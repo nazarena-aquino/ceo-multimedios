@@ -13,7 +13,7 @@ const proyectos = [
     categoria: 'Aplicación Web',
     title: 'Aplicación para CEO FM Radio Online',
     desc: 'Radio online con acceso directo para escuchar en vivo.',
-    link: 'https://radio-online-ceo.vercel.app/',
+    link: 'https://ceomultimedios.online/',
     color: '#5BC8F5',
   },
   {
