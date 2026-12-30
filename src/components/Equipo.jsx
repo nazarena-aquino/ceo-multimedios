@@ -11,15 +11,6 @@ const equipo = [
     tags: ['Diseño', 'Branding', 'Estrategia', 'Social Media', 'Marketing'],
     linkedin: 'https://www.linkedin.com/in/ana-paula-benitez-00218b362/',
   },
-  {
-    nombre: 'Nazarena Aquino',
-    rol: 'Desarrolladora de Software Multiplataforma',
-    bio: 'Especialista en el diseño de soluciones digitales escalables. Orientada a la automatización de procesos y la creación de plataformas eficientes.',
-    color: '#5BC8F5',
-    initials: 'NA',
-    tags: ['Web', 'Mobile', 'Automatización'],
-    linkedin: 'https://www.linkedin.com/in/nazarena-ayelen-aquino-b606a2205/',
-  },
 ]
 
 export default function Equipo() {
